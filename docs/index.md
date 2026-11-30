@@ -348,6 +348,35 @@ Ce site s'adresse au groupe des élèves de terminale du lycée Notre Dame du Mu
 
 --> 
 
+
+
+    
+
+***       
+
+## Le 30/11
+
+=== "CONTENU DE SÉANCE"    
+
+    - Correction de Evaluation [Récursif, Pile et File](./SU/Eval_2_recursif_pile_file.pdf){target=_blank} :
+        - [récursif ex1 et ex2](./SU/Recursif-ex1&ex2-COR.pdf){target=_blank},
+        - [Hanoï](./SD/Hanoi/HANOI_Ecrit-correction-rouge.pdf){target=_blank}.
+    
+    - **Faire** en pratique l'exercice de l'évaluation autour des tours de Hanoï :
+
+        - [Partie A](https://nbviewer.org/urls/ericecmorlaix.github.io/TNSI_2026-2027/SD/Hanoi/HANOI_Pratique_A.ipynb){target=_blank} [Capytale n° be71-4786809](https://capytale2.ac-paris.fr/web/c/be71-4786809){target=_blank .md-button .md-button--primary} [:fontawesome-solid-download:](https://ericecmorlaix.github.io/TNSI_2026-2027/SD/Hanoi/HANOI_Pratique_A.ipynb){ .md-button .md-button--primary} ;
+        - [Partie B](https://nbviewer.org/urls/ericecmorlaix.github.io/TNSI_2026-2027/SD/Hanoi/HANOI_Pratique_B.ipynb){target=_blank} [Capytale n° 61cd-4789652](https://capytale2.ac-paris.fr/web/c/61cd-4789652){target=_blank .md-button .md-button--primary} [:fontawesome-solid-download:](https://ericecmorlaix.github.io/TNSI_2026-2027/SD/Hanoi/HANOI_Pratique_B.ipynb){ .md-button .md-button--primary} ;
+        - [Partie C](https://nbviewer.org/urls/ericecmorlaix.github.io/TNSI_2026-2027/SD/Hanoi/HANOI_Pratique_C.ipynb){target=_blank} [Capytale n° 8da6-4807042](https://capytale2.ac-paris.fr/web/c/8da6-4807042){target=_blank .md-button .md-button--primary} [:fontawesome-solid-download:](https://ericecmorlaix.github.io/TNSI_2026-2027/SD/Hanoi/HANOI_Pratique_C.ipynb){ .md-button .md-button--primary} ;
+    
+    
+=== "TRAVAIL À FAIRE"
+   
+    - **Appliquer** la récursivité aux exercices pratiques [Codex Récursif sur Capytale n°`ea01-12668546`](https://capytale2.ac-paris.fr/web/c/ea01-12668546){target=_blank} et [Répertoires sous Linux](https://codex.forge.apps.education.fr/en_travaux/repertoire_linux_POO/#repertoires-sous-linux){target=_blank} ;
+    - **S'entrainer** en POO en réalisant des exercices pratiques avec [Codex sur Capytale n°`c694-11718021`](https://capytale2.ac-paris.fr/web/c/c694-11718021){target=_blank} ;
+    - **S'entrainer** avec des structures linéaires en réalisant des exercices pratiques avec [Codex sur Capytale n°`5ae9-12524971`](https://capytale2.ac-paris.fr/web/c/5ae9-12524971){target=_blank} ;
+    - **S'entrainer** pour la [Nuit du Code en programmant en POO un Space Invaders en ASCII](https://nuitducode.forge.apps.education.fr/asciitroid/index.html) ;
+
+
 ***       
 
 ## Le 24/11
