@@ -311,17 +311,14 @@ Ce site s'adresse au groupe des élèves de terminale du lycée Notre Dame du Mu
         - [https://colibri.unistra.fr](https://colibri.unistra.fr/fr/course/list/notions-de-base-en-sql){target=_blank} ;
         - [https://sqlzoo.net](https://sqlzoo.net/wiki/SQL_Tutorial){target=_blank} ;
 
-    - **Appliquer** la récursivité aux exercices pratiques [Suite de Fibonacci (1)](https://codex.forge.apps.education.fr/en_travaux/fib_1/){target=_blank}, [Répertoires sous Linux](https://codex.forge.apps.education.fr/en_travaux/repertoire_linux_POO/#repertoires-sous-linux){target=_blank} et [Codex/Capytale n°`f002-8216508`](https://capytale2.ac-paris.fr/web/c/f002-8216508){target=_blank} en conservant une trace de vos codes sur [Capytale n° ffd8-4491748](https://capytale2.ac-paris.fr/web/c/ffd8-4491748){target=_blank .md-button .md-button--primary} ;
-
-    - **Finir** les [exercices pratiques de Codex via Capytale n°`00d9-7948274`](https://capytale2.ac-paris.fr/web/c/00d9-7948274){target=_blank} tout en conservant une trace de vos développements dans le notebook [Exos-structures_linéaires-POO Capytale n°`8337-8033909`](https://capytale2.ac-paris.fr/web/c/8337-8033909){target=_blank}  ; 
-       
+--> 
 
 ***
-## Du 08/12
+## Du 04/12
 
 === "CONTENU DE SÉANCE"
-
-    - **S'inscrire** sur la Khan Academy et **rejoindre** [la classe TNSI_2026-2027 code 9VCB7ZF9](https://www.khanacademy.org/join/9VCB7ZF9){target=_blank} pour faire les activités d'initiation à la programmation en langage [SQL](https://fr.khanacademy.org/computing/computer-programming/sql){target=_blank} ;
+    - **Préparer** un oral de restitution du TP autour des tours de Hanoï pour le 07/12 ; 
+    - **Faire** les activités d'initiation à la programmation en langage [SQL](https://fr.khanacademy.org/computing/computer-programming/sql){target=_blank} sur la Khan Academy ;
     - **Faire** les activités ​du notebook [SQL-Structured_Query_Language](https://nbviewer.org/urls/ericecmorlaix.github.io/TNSI_2026-2027/BD/SQL-Structured_Query_Language.ipynb){target=_blank}
     [Capytale n° 4799-4903658](https://capytale2.ac-paris.fr/web/c/4799-4903658){target=_blank .md-button .md-button--primary}
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/TNSI_2026-2027//BD/SQL-Structured_Query_Language.ipynb){ .md-button .md-button--primary} ;
@@ -340,17 +337,9 @@ Ce site s'adresse au groupe des élèves de terminale du lycée Notre Dame du Mu
     - **S'entrainer** encore sur les sites :
         - [https://colibri.unistra.fr](https://colibri.unistra.fr/fr/course/list/notions-de-base-en-sql){target=_blank} ;
         - [https://sqlzoo.net](https://sqlzoo.net/wiki/SQL_Tutorial){target=_blank} ;
-
-    - **Appliquer** la récursivité aux exercices pratiques [Suite de Fibonacci (1)](https://codex.forge.apps.education.fr/en_travaux/fib_1/){target=_blank}, [Répertoires sous Linux](https://codex.forge.apps.education.fr/en_travaux/repertoire_linux_POO/#repertoires-sous-linux){target=_blank} et [Codex/Capytale n°`f002-8216508`](https://capytale2.ac-paris.fr/web/c/f002-8216508){target=_blank} en conservant une trace de vos codes sur [Capytale n° ffd8-4491748](https://capytale2.ac-paris.fr/web/c/ffd8-4491748){target=_blank .md-button .md-button--primary} ;
-
-    - **Finir** les [exercices pratiques de Codex via Capytale n°`00d9-7948274`](https://capytale2.ac-paris.fr/web/c/00d9-7948274){target=_blank} tout en conservant une trace de vos développements dans le notebook [Exos-structures_linéaires-POO Capytale n°`8337-8033909`](https://capytale2.ac-paris.fr/web/c/8337-8033909){target=_blank}  ; 
-
-
---> 
-
-
-
     
+    - **Finaliser** [Codex Récursif sur Capytale n°`ea01-12668546`](https://capytale2.ac-paris.fr/web/c/ea01-12668546){target=_blank} et [Répertoires sous Linux](https://codex.forge.apps.education.fr/en_travaux/repertoire_linux_POO/#repertoires-sous-linux){target=_blank}, [Codex POO sur Capytale n°`c694-11718021`](https://capytale2.ac-paris.fr/web/c/c694-11718021){target=_blank} ; [Codex structures linéaires sur Capytale n°`5ae9-12524971`](https://capytale2.ac-paris.fr/web/c/5ae9-12524971){target=_blank} ;
+    - **S'entrainer** pour la [Nuit du Code en programmant en POO un Space Invaders en ASCII](https://nuitducode.forge.apps.education.fr/asciitroid/index.html) ;
 
 ***       
 
