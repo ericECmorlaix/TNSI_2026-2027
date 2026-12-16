@@ -340,6 +340,7 @@ Ce site s'adresse au groupe des élèves de terminale du lycée Notre Dame du Mu
     
     - **Finaliser** [Codex Récursif sur Capytale n°`ea01-12668546`](https://capytale2.ac-paris.fr/web/c/ea01-12668546){target=_blank} et [Répertoires sous Linux](https://codex.forge.apps.education.fr/en_travaux/repertoire_linux_POO/#repertoires-sous-linux){target=_blank}, [Codex POO sur Capytale n°`c694-11718021`](https://capytale2.ac-paris.fr/web/c/c694-11718021){target=_blank} ; [Codex structures linéaires sur Capytale n°`5ae9-12524971`](https://capytale2.ac-paris.fr/web/c/5ae9-12524971){target=_blank} ;
     - **S'entrainer** pour la [Nuit du Code en programmant en POO un Space Invaders en ASCII](https://nuitducode.forge.apps.education.fr/asciitroid/index.html) ;
+    - **Résoudre** [le jeu des ombres](https://le-jeu-des-ombres.forge.apps.education.fr/index.html){target=_blank} ;
 
 ***       
 
